@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B BOLD FOREVER | BOLD Unisex — Streetwear &amp; Partywear</title>
+  <meta name="description" content="Not your average streetwear. Serving looks all over India from Siliguri 734003. Unisex partywear, streetwear drops, eyewear & statement fits." />
+  <link id="favicon" rel="icon" type="image/svg+xml" href="" />
+
+  <!-- Google Fonts: Syne (Editorial Display) + Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-void: #08080a;
+      --bg-surface: #111114;
+      --bg-card: #16161a;
+      --bg-elevated: #1f1f25;
+      --text-white: #f7f7f8;
+      --text-silver: #c2c6cf;
+      --text-muted: #8b8f99;
+      --copper: #d19363;
+      --copper-soft: rgba(209, 147, 99, 0.14);
+      --silver-line: rgba(226, 230, 238, 0.13);
+      --silver-strong: rgba(226, 230, 238, 0.28);
+      --wa-green: #25d366;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-editorial: 0 24px 54px rgba(0, 0, 0, 0.6);
+      --ease: 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+      background-color: var(--bg-void);
+      color: var(--text-white);
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 82% 8%, rgba(209, 147, 99, 0.11), transparent 36%),
+        radial-gradient(circle at 14% 26%, rgba(194, 198, 207, 0.07), transparent 34%),
+        var(--bg-void);
+      min-height: 100vh;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .display {
+      font-family: "Syne", sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    /* Announcement Strip */
+    .marquee-bar {
+      background: linear-gradient(90deg, #121216 0%, #1c1918 50%, #121216 100%);
+      border-bottom: 1px solid var(--silver-line);
+      padding: 8px 14px;
+      text-align: center;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--text-silver);
+    }
+
+    .marquee-bar span {
+      color: var(--copper);
+    }
+
+    /* 1. Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(8, 8, 10, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--silver-line);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 70px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-logo-wrap {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 1px solid rgba(209, 147, 99, 0.45);
+      background: #050505;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+    }
+
+    .brand-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .brand-copy {
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(0.98rem, 2.8vw, 1.15rem);
+      font-weight: 800;
+      line-height: 1.05;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--copper);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.89rem;
+      font-weight: 600;
+      color: var(--text-silver);
+    }
+
+    .nav-links a {
+      padding: 8px 2px;
+      transition: color var(--ease);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-white);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: transform var(--transition), background var(--ease), border-color var(--ease), box-shadow var(--ease);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-white {
+      background: var(--text-white);
+      color: #08080a;
+    }
+
+    .btn-white:hover {
+      background: var(--copper);
+      color: #08080a;
+      transform: translateY(-1px);
+    }
+
+    .btn-wa {
+      background: var(--wa-green);
+      color: #06140c;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.2);
+    }
+
+    .btn-wa:hover {
+      background: #33e074;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--silver-strong);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-white);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--copper);
+      background: rgba(209, 147, 99, 0.1);
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 0 15px;
+      font-size: 0.8rem;
+    }
+
+    .nav-cta-desktop {
+      display: none;
+    }
+
+    .menu-btn {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--silver-strong);
+      background: var(--bg-card);
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .menu-btn span {
+      width: 19px;
+      height: 2px;
+      background: var(--text-white);
+      border-radius: 2px;
+      transition: transform var(--ease), opacity var(--ease);
+    }
+
+    .menu-btn[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .menu-btn[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+    .menu-btn[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px 18px 18px;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--silver-line);
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a.m-link {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      color: var(--text-silver);
+    }
+
+    .mobile-menu a.m-link:hover {
+      background: var(--bg-elevated);
+      color: var(--text-white);
+    }
+
+    /* 2. Hero Section */
+    .hero {
+      padding: clamp(32px, 5vw, 64px) 0 clamp(26px, 4vw, 48px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--copper-soft);
+      border: 1px solid rgba(209, 147, 99, 0.38);
+      color: var(--copper);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(2.2rem, 6.4vw, 4.1rem);
+      line-height: 0.98;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 .metallic {
+      background: linear-gradient(120deg, #ffffff 10%, #c7cbd4 55%, #d19363 95%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subhead {
+      font-size: clamp(1rem, 2.3vw, 1.14rem);
+      font-weight: 600;
+      color: var(--text-white);
+      margin-bottom: 8px;
+    }
+
+    .hero-location-copy {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin-bottom: 24px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .hero-meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--silver-line);
+      font-size: 0.83rem;
+      color: var(--text-silver);
+    }
+
+    .hero-meta-bar strong {
+      color: var(--text-white);
+    }
+
+    /* Stylized Streetwear Lookbook Showcase Card */
+    .lookbook-card {
+      position: relative;
+      background:
+        radial-gradient(circle at top center, rgba(209, 147, 99, 0.16), transparent 55%),
+        var(--bg-card);
+      border: 1px solid var(--silver-strong);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-editorial);
+      overflow: hidden;
+    }
+
+    .lookbook-stage {
+      position: relative;
+      border-radius: var(--radius-md);
+      background: #09090b;
+      border: 1px solid var(--silver-line);
+      padding: 28px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+    }
+
+    .lookbook-logo {
+      width: clamp(165px, 42vw, 215px);
+      height: clamp(165px, 42vw, 215px);
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1.5px solid rgba(209, 147, 99, 0.45);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.8);
+    }
+
+    .lookbook-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .lookbook-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .chip {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: var(--bg-elevated);
+      border: 1px solid var(--silver-line);
+      color: var(--text-silver);
+    }
+
+    .chip.copper {
+      background: var(--copper-soft);
+      border-color: rgba(209, 147, 99, 0.42);
+      color: var(--copper);
+    }
+
+    .lookbook-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 4px 2px;
+    }
+
+    .lookbook-bottom h3 {
+      font-family: "Syne", sans-serif;
+      font-size: 1rem;
+    }
+
+    .lookbook-bottom p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Section Headings */
+    .section {
+      padding: clamp(36px, 5vw, 60px) 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .kicker {
+      font-size: 0.73rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 5px;
+    }
+
+    .section-title {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(1.55rem, 4.2vw, 2.35rem);
+      line-height: 1.08;
+    }
+
+    /* 3. Collections & Filter Tabs */
+    .filter-tabs {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 24px;
+      scrollbar-width: none;
+    }
+
+    .filter-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex-shrink: 0;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--silver-line);
+      color: var(--text-silver);
+      font-size: 0.86rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all var(--ease);
+    }
+
+    .tab-btn:hover {
+      border-color: var(--silver-strong);
+      color: var(--text-white);
+    }
+
+    .tab-btn.active {
+      background: var(--text-white);
+      color: #08080a;
+      border-color: var(--text-white);
+    }
+
+    .tab-count {
+      font-size: 0.72rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .tab-btn.active .tab-count {
+      background: rgba(8, 8, 10, 0.14);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--silver-line);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--ease), border-color var(--ease), box-shadow var(--ease);
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(209, 147, 99, 0.5);
+      box-shadow: var(--shadow-editorial);
+    }
+
+    .product-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: #0d0d10;
+      overflow: hidden;
+      display: block;
+      text-align: left;
+    }
+
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .product-card:hover .product-media img {
+      transform: scale(1.04);
+    }
+
+    .media-badges {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .badge-cat {
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(8, 8, 10, 0.84);
+      border: 1px solid var(--silver-line);
+      color: var(--text-silver);
+      font-size: 0.69rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .badge-drop {
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(209, 147, 99, 0.94);
+      color: #08080a;
+      font-size: 0.69rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .quick-view-tag {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(8, 8, 10, 0.82);
+      border: 1px solid var(--silver-strong);
+      color: var(--text-white);
+      font-size: 0.74rem;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+    }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 9px;
+    }
+
+    .card-top-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.75rem;
+    }
+
+    .card-fit {
+      color: var(--copper);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .card-sizes {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .card-title {
+      font-family: "Syne", sans-serif;
+      font-size: 1.12rem;
+      line-height: 1.2;
+    }
+
+    .card-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .card-bottom {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--silver-line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .price {
+      font-family: "Syne", sans-serif;
+      font-size: 1.38rem;
+      font-weight: 800;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    /* Happy Customers Fit Gallery Strip */
+    .customers-strip {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .customer-card {
+      background: var(--bg-card);
+      border: 1px solid var(--silver-line);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: border-color var(--ease);
+    }
+
+    .customer-card:hover {
+      border-color: rgba(209, 147, 99, 0.45);
+    }
+
+    .customer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .avatar-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar-circle {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2b2623, #17171b);
+      border: 1px solid var(--copper);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Syne", sans-serif;
+      font-weight: 800;
+      font-size: 0.85rem;
+      color: var(--copper);
+    }
+
+    .stars {
+      color: var(--copper);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+    }
+
+    .customer-quote {
+      font-size: 0.89rem;
+      color: var(--text-silver);
+    }
+
+    .customer-fit-tag {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* 4. Why BOLD Section */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .why-card {
+      background: var(--bg-card);
+      border: 1px solid var(--silver-line);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      transition: transform var(--ease), border-color var(--ease);
+    }
+
+    .why-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--silver-strong);
+    }
+
+    .why-num {
+      font-family: "Syne", sans-serif;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--copper);
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .why-card h3 {
+      font-family: "Syne", sans-serif;
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .why-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* 5. Visit & Contact + Footer */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border: 1px solid var(--silver-strong);
+      border-radius: var(--radius-lg);
+      padding: clamp(22px, 4vw, 32px);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--bg-surface);
+      border: 1px solid var(--silver-line);
+      border-radius: var(--radius-sm);
+    }
+
+    .contact-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--copper);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .contact-val {
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .social-card {
+      background:
+        radial-gradient(circle at top right, rgba(209, 147, 99, 0.18), transparent 52%),
+        var(--bg-card);
+      border: 1px solid rgba(209, 147, 99, 0.36);
+      border-radius: var(--radius-lg);
+      padding: clamp(22px, 4vw, 32px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .site-footer {
+      margin-top: 24px;
+      border-top: 1px solid var(--silver-line);
+      background: #050506;
+      padding: 36px 0 24px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 22px;
+      font-size: 0.88rem;
+      color: var(--text-silver);
+      font-weight: 600;
+    }
+
+    .footer-links a:hover {
+      color: var(--copper);
+    }
+
+    .footer-bottom {
+      padding-top: 16px;
+      border-top: 1px solid var(--silver-line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.79rem;
+      color: var(--text-muted);
+    }
+
+    /* Quick-View & Order Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(4, 4, 6, 0.84);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 860px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--silver-strong);
+      border-radius: var(--radius-lg);
+      position: relative;
+      box-shadow: var(--shadow-editorial);
+      animation: modalPop 0.2s ease-out;
+    }
+
+    @keyframes modalPop {
+      from { opacity: 0; transform: translateY(14px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 5;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(8, 8, 10, 0.86);
+      border: 1px solid var(--silver-strong);
+      color: var(--text-white);
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      border-color: var(--copper);
+      color: var(--copper);
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .modal-photo {
+      background: #0b0b0e;
+      aspect-ratio: 4 / 5;
+      max-height: 440px;
+      overflow: hidden;
+    }
+
+    .modal-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .modal-info {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .size-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .size-opt {
+      min-width: 44px;
+      min-height: 38px;
+      padding: 0 12px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px solid var(--silver-line);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-silver);
+    }
+
+    .size-opt.selected {
+      background: var(--text-white);
+      color: #08080a;
+      border-color: var(--text-white);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(18px);
+      background: var(--text-white);
+      color: #08080a;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.24s ease;
+      z-index: 150;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Breakpoints */
+    @media (min-width: 600px) {
+      .nav-cta-desktop {
+        display: inline-flex;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .customers-strip {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .menu-btn,
+      .mobile-menu {
+        display: none !important;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.18fr 0.82fr;
+        gap: 46px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .customers-strip {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .why-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+
+      .modal-grid {
+        grid-template-columns: 1fr 1.05fr;
+      }
+
+      .modal-photo {
+        aspect-ratio: auto;
+        max-height: none;
+        height: 100%;
+      }
+
+      .modal-info {
+        padding: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Shipping Strip -->
+  <div class="marquee-bar">
+    SILIGURI 734003 • <span>PAN-INDIA SHIPPING</span> • UNISEX PARTYWEAR, STREETWEAR &amp; MORE
+  </div>
+
+  <!-- 1. Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-logo-wrap">
+          <img class="bold-logo-img" alt="BOLD Unisex Logo" />
+        </div>
+        <div class="brand-copy">
+          <div class="brand-title">B BOLD FOREVER</div>
+          <div class="brand-sub">BOLD Unisex • @bold.unisex</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#collections">New Arrivals</a>
+        <a href="#collections" onclick="setCategory('All')">Categories</a>
+        <a href="#happy-customers">Happy Customers</a>
+        <a href="#visit">Visit / Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://wa.me/917063277237?text=Hi%20B%20BOLD%20FOREVER!%20I%20want%20to%20shop%20your%20latest%20drops."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-white btn-sm nav-cta-desktop"
+        >
+          Order on WhatsApp
+        </a>
+        <button
+          type="button"
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile Navigation">
+      <a href="#collections" class="m-link">New Arrivals &amp; Categories</a>
+      <a href="#happy-customers" class="m-link">Happy Customers</a>
+      <a href="#why-bold" class="m-link">Why BOLD</a>
+      <a href="#visit" class="m-link">Visit / Contact (Siliguri 734003)</a>
+      <a
+        href="https://wa.me/917063277237"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-wa"
+        style="margin-top: 6px;"
+      >
+        Order on WhatsApp (7063277237)
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            ★ B BOLD FOREVER • @bold.unisex
+          </div>
+
+          <h1>
+            NOT YOUR AVERAGE<br />
+            <span class="metallic">STREETWEAR.</span>
+          </h1>
+
+          <p class="hero-subhead">
+            Not your average streetwear. Serving looks all over India.
+          </p>
+
+          <p class="hero-location-copy">
+            Serving looks all over India from Siliguri 734003 — curated oversized tees, statement partywear silhouettes, edgy unisex outerwear, and everyday eyewear.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#collections" class="btn btn-white">
+              Explore Drops ↓
+            </a>
+            <a
+              href="https://wa.me/917063277237?text=Hey%20BOLD%20Unisex!%20I%E2%80%99m%20checking%20out%20your%20latest%20streetwear%20drops."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-wa"
+            >
+              Chat on WhatsApp
+            </a>
+          </div>
+
+          <div class="hero-meta-bar">
+            <div>📍 <strong>Siliguri 734003</strong></div>
+            <div>🚚 <strong>Pan-India</strong> Delivery</div>
+            <div>📞 <strong>7063277237</strong> Direct Support</div>
+          </div>
+        </div>
+
+        <!-- Stylized Streetwear Lookbook Showcase -->
+        <div class="lookbook-card">
+          <div class="lookbook-stage">
+            <div class="lookbook-logo">
+              <img class="bold-logo-img" alt="BOLD Unisex Official Emblem" />
+            </div>
+
+            <div class="lookbook-tags">
+              <span class="chip copper">Unisex Partywear</span>
+              <span class="chip">Streetwear</span>
+              <span class="chip">Eyewear</span>
+            </div>
+          </div>
+
+          <div class="lookbook-bottom">
+            <div>
+              <h3>B BOLD FOREVER</h3>
+              <p>Fresh Siliguri Drop • Pan-India Shipping</p>
+            </div>
+            <a
+              href="https://instagram.com/bold.unisex"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-sm"
+            >
+              DM @bold.unisex
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured Categories / Collections -->
+    <section id="collections" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Curated Collections</div>
+            <h2 class="section-title">Featured Drops &amp; Categories</h2>
+          </div>
+          <span id="itemCounter" style="font-size: 0.84rem; color: var(--text-muted); font-weight: 600;">
+            Showing 6 looks
+          </span>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Collection categories">
+          <button type="button" class="tab-btn active" data-cat="All" aria-pressed="true">
+            All Drops <span class="tab-count" id="cnt-All">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-cat="New Arrivals" aria-pressed="false">
+            New Arrivals <span class="tab-count" id="cnt-New Arrivals">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-cat="Accessories & Eyewear" aria-pressed="false">
+            Accessories &amp; Eyewear <span class="tab-count" id="cnt-Accessories & Eyewear">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-cat="Dresses & Statement Fits" aria-pressed="false">
+            Dresses &amp; Statement Fits <span class="tab-count" id="cnt-Dresses & Statement Fits">0</span>
+          </button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Happy Customers Fit Gallery Strip -->
+    <section id="happy-customers" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Verified Fits Across India</div>
+            <h2 class="section-title">Happy Customers</h2>
+          </div>
+          <a
+            href="https://instagram.com/bold.unisex"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="font-size: 0.86rem; color: var(--copper); font-weight: 700;"
+          >
+            Tag @bold.unisex to get featured ↗
+          </a>
+        </div>
+
+        <div class="customers-strip">
+          <article class="customer-card">
+            <div class="customer-top">
+              <div class="avatar-pill">
+                <div class="avatar-circle">AR</div>
+                <div>
+                  <div style="font-weight: 700; font-size: 0.9rem;">Aarav R.</div>
+                  <div style="font-size: 0.74rem; color: var(--text-muted);">Siliguri, WB</div>
+                </div>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <p class="customer-quote">
+              "Drop-shoulder boxy fit hits different. Fabric weight is unreal and WhatsApp ordering took 2 minutes."
+            </p>
+            <div class="customer-fit-tag">Wore: Acid-Wash Barbed Wire Tee (L)</div>
+          </article>
+
+          <article class="customer-card">
+            <div class="customer-top">
+              <div class="avatar-pill">
+                <div class="avatar-circle">NK</div>
+                <div>
+                  <div style="font-weight: 700; font-size: 0.9rem;">Niharika K.</div>
+                  <div style="font-size: 0.74rem; color: var(--text-muted);">Kolkata, WB</div>
+                </div>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <p class="customer-quote">
+              "Ordered the sculpted slit party dress for a night out—delivered to Kolkata in 3 days. Total head-turner."
+            </p>
+            <div class="customer-fit-tag">Wore: Noir Sculpted Cutout Dress (S)</div>
+          </article>
+
+          <article class="customer-card">
+            <div class="customer-top">
+              <div class="avatar-pill">
+                <div class="avatar-circle">TD</div>
+                <div>
+                  <div style="font-weight: 700; font-size: 0.9rem;">Tenzing D.</div>
+                  <div style="font-size: 0.74rem; color: var(--text-muted);">Gangtok, SK</div>
+                </div>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <p class="customer-quote">
+              "Chrome wrap shades + cropped bomber combo looked straight out of an editorial shoot. 10/10 curation."
+            </p>
+            <div class="customer-fit-tag">Wore: Chrome Blade Shades &amp; Bomber</div>
+          </article>
+
+          <article class="customer-card">
+            <div class="customer-top">
+              <div class="avatar-pill">
+                <div class="avatar-circle">SM</div>
+                <div>
+                  <div style="font-weight: 700; font-size: 0.9rem;">Sanya M.</div>
+                  <div style="font-size: 0.74rem; color: var(--text-muted);">Bengaluru, KA</div>
+                </div>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <p class="customer-quote">
+              "Love that BOLD blends unisex streetwear and party silhouettes without looking basic. Already eyeing the next drop."
+            </p>
+            <div class="customer-fit-tag">Wore: Unisex Draped Trench Coat (M)</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Why BOLD Section -->
+    <section id="why-bold" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">The BOLD Standard</div>
+            <h2 class="section-title">Why BOLD</h2>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card">
+            <div class="why-num">01 / NATIONWIDE</div>
+            <h3>Pan-India Shipping</h3>
+            <p>
+              Dispatched quickly from Siliguri 734003 to every major city and town across India with live tracking updates on WhatsApp.
+            </p>
+          </article>
+
+          <article class="why-card">
+            <div class="why-num">02 / LIMITED RUNS</div>
+            <h3>Curated Streetwear Drops</h3>
+            <p>
+              Handpicked unisex streetwear, edgy evening silhouettes, and standout accessories—built for people who refuse to blend in.
+            </p>
+          </article>
+
+          <article class="why-card">
+            <div class="why-num">03 / HUMAN FIRST</div>
+            <h3>Direct Order Support</h3>
+            <p>
+              No clunky checkout hoops. Chat directly with our Siliguri styling desk on <strong>7063277237</strong> for sizing help and instant orders.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Visit & Contact -->
+    <section id="visit" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Connect &amp; Order</div>
+            <h2 class="section-title">Visit &amp; Contact</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div>
+              <h3 class="display" style="font-size: 1.4rem; margin-bottom: 6px;">B BOLD FOREVER</h3>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">
+                Reach out directly for sizing advice, custom styling inquiries, or instant pan-India drop orders.
+              </p>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Base Location</div>
+                <div class="contact-val">Siliguri 734003, West Bengal</div>
+              </div>
+              <span class="chip copper">Pan-India Shipping</span>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-label">Phone &amp; WhatsApp Desk</div>
+                <div class="contact-val">+91 7063277237</div>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <button type="button" class="btn btn-outline btn-sm" onclick="copyPhone()">Copy</button>
+                <a href="tel:+917063277237" class="btn btn-outline btn-sm">Call</a>
+                <a
+                  href="https://wa.me/917063277237"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-wa btn-sm"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-card">
+            <div>
+              <div class="kicker">Follow The Drops</div>
+              <h3 class="display" style="font-size: 1.55rem; margin-bottom: 10px;">
+                @bold.unisex &amp; Bboldforever
+              </h3>
+              <p style="font-size: 0.92rem; color: var(--text-silver);">
+                Catch daily fit reels, Happy Customers highlights, and early drop previews on Instagram and Facebook.
+              </p>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a
+                href="https://instagram.com/bold.unisex"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-white"
+              >
+                Instagram: @bold.unisex ↗
+              </a>
+              <a
+                href="https://facebook.com/Bboldforever"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Facebook: Bboldforever ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand">
+          <div class="brand-logo-wrap" style="width: 42px; height: 42px;">
+            <img class="bold-logo-img" alt="BOLD Unisex Logo" />
+          </div>
+          <div class="brand-copy">
+            <div class="brand-title">B BOLD FOREVER</div>
+            <div class="brand-sub">BOLD Unisex • Siliguri 734003</div>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a href="#collections">New Arrivals</a>
+          <a href="#happy-customers">Happy Customers</a>
+          <a href="#why-bold">Why BOLD</a>
+          <a href="tel:+917063277237">7063277237</a>
+          <a href="https://instagram.com/bold.unisex" target="_blank" rel="noopener noreferrer">@bold.unisex</a>
+          <a href="https://facebook.com/Bboldforever" target="_blank" rel="noopener noreferrer">Bboldforever</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> B BOLD FOREVER (BOLD Unisex). All rights reserved.</span>
+        <span>Not your average streetwear. Serving looks all over India.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick-View & Inquiry Modal -->
+  <div class="modal-backdrop" id="quickModal" role="dialog" aria-modal="true" aria-labelledby="qmTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="qmClose" aria-label="Close modal">✕</button>
+      <div class="modal-grid" id="qmBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied!</div>
+
+  <script>
+    /* =========================================================================
+       BUILT-IN BOLD UNISEX CIRCULAR EMBLEM SVG
+       ========================================================================= */
+    const BOLD_LOGO_SVG = `
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+        <defs>
+          <linearGradient id="copperGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+            <stop offset="0%" stop-color="#e3ab7d"/>
+            <stop offset="50%" stop-color="#c37f4e"/>
+            <stop offset="100%" stop-color="#8c4e28"/>
+          </linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="200" fill="#050505"/>
+
+        <!-- Barbed-wire ring -->
+        <g stroke="url(#copperGrad)" fill="none" stroke-linecap="round">
+          <circle cx="212" cy="186" r="88" stroke-width="2.6"/>
+          <path d="M180,104 L188,96 M180,96 L188,104 M242,102 L250,94 M242,94 L250,102 M296,154 L304,146 M296,146 L304,154 M282,246 L290,238 M282,238 L290,246 M218,278 L226,270 M218,270 L226,278 M152,256 L160,248 M152,248 L160,256" stroke-width="2.2"/>
+        </g>
+
+        <!-- BOLD Typography -->
+        <text x="86" y="218" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="82" fill="url(#copperGrad)">B</text>
+        <text x="166" y="218" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="82" fill="url(#copperGrad)">OL</text>
+        <text x="275" y="218" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="82" fill="url(#copperGrad)">D</text>
+
+        <!-- Stylized Party Dress Silhouette between B and O -->
+        <g fill="#050505" stroke="url(#copperGrad)" stroke-width="2.4" stroke-linejoin="round">
+          <path d="M148,118 L148,132 M162,118 L162,132"/>
+          <path d="M144,132 L155,140 L166,132 L163,164 L168,184 L183,242 Q155,254 127,242 L142,184 L147,164 Z"/>
+          <path d="M146,168 Q155,173 164,168" fill="none" stroke-width="1.6"/>
+        </g>
+
+        <!-- Stylized Oversized Streetwear Tee over D -->
+        <g fill="#050505" stroke="url(#copperGrad)" stroke-width="2.4" stroke-linejoin="round">
+          <path d="M276,162 L294,156 Q304,165 314,156 L332,162 L344,186 L330,194 L323,182 L323,228 L285,228 L285,182 L278,194 L264,186 Z"/>
+          <path d="M294,156 Q304,168 314,156" fill="none" stroke-width="2"/>
+        </g>
+
+        <!-- Tagline -->
+        <text x="200" y="314" text-anchor="middle" font-family="Georgia, serif" font-size="14.2" fill="url(#copperGrad)" letter-spacing="0.4">
+          Unisex Partywear, Streetwear and more...
+        </text>
+      </svg>
+    `;
+
+    const BOLD_LOGO_URI = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(BOLD_LOGO_SVG);
+    document.getElementById("favicon").href = BOLD_LOGO_URI;
+    document.querySelectorAll(".bold-logo-img").forEach((img) => {
+      img.src = BOLD_LOGO_URI;
+    });
+
+    /* =========================================================================
+       EDITORIAL LOOKBOOK PRODUCT VISUALS
+       ========================================================================= */
+    function lookbookVisual(kind, base, accent, code, subtitle) {
+      const shapes = {
+        tee: `
+          <path d="M118,136 L164,116 Q200,138 236,116 L282,136 L334,218 L288,242 L266,204 L266,374 L134,374 L134,204 L112,242 L66,218 Z" fill="${base}" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+          <circle cx="200" cy="224" r="46" fill="none" stroke="${accent}" stroke-width="2.5" stroke-dasharray="10 5"/>
+          <text x="200" y="232" text-anchor="middle" font-family="Syne, sans-serif" font-weight="800" font-size="22" fill="${accent}">BOLD</text>
+        `,
+        outerwear: `
+          <path d="M150,112 L250,112 L242,140 L158,140 Z" fill="${accent}"/>
+          <path d="M116,132 L158,118 L242,118 L284,132 L338,236 L292,258 L266,202 L266,376 L134,376 L134,202 L108,258 L62,236 Z" fill="${base}" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+          <line x1="200" y1="140" x2="200" y2="376" stroke="${accent}" stroke-width="3.5"/>
+          <rect x="148" y="264" width="38" height="50" rx="4" fill="rgba(255,255,255,0.06)"/>
+          <rect x="214" y="264" width="38" height="50" rx="4" fill="rgba(255,255,255,0.06)"/>
+        `,
+        shades: `
+          <path d="M72,226 L124,202 L276,202 L328,226" fill="none" stroke="${accent}" stroke-width="6" stroke-linecap="round"/>
+          <polygon points="88,212 184,212 174,274 98,266" fill="${base}" stroke="${accent}" stroke-width="4"/>
+          <polygon points="216,212 312,212 302,266 226,274" fill="${base}" stroke="${accent}" stroke-width="4"/>
+          <line x1="184" y1="220" x2="216" y2="220" stroke="${accent}" stroke-width="5"/>
+          <line x1="112" y1="224" x2="146" y2="256" stroke="rgba(255,255,255,0.35)" stroke-width="3"/>
+        `,
+        cap: `
+          <path d="M116,252 C116,164 284,164 284,252 Z" fill="${base}" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+          <path d="M98,252 Q200,230 322,270 Q242,290 118,268 Z" fill="${accent}"/>
+          <text x="200" y="220" text-anchor="middle" font-family="Syne, sans-serif" font-weight="800" font-size="16" fill="#fff">BOLD</text>
+        `,
+        dress: `
+          <path d="M168,116 L168,144 M232,116 L232,144" stroke="${accent}" stroke-width="4" stroke-linecap="round"/>
+          <path d="M158,144 L200,164 L242,144 L234,212 L264,376 Q200,394 136,376 L166,212 Z" fill="${base}" stroke="${accent}" stroke-width="3"/>
+          <path d="M222,290 L236,378" stroke="#0b0b0e" stroke-width="6"/>
+        `,
+        coat: `
+          <path d="M120,126 L164,108 L200,148 L236,108 L280,126 L332,248 L290,266 L264,204 L264,386 L136,386 L136,204 L110,266 L68,248 Z" fill="${base}" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+          <polygon points="164,108 200,170 176,184" fill="${accent}" opacity="0.88"/>
+          <polygon points="236,108 200,170 224,184" fill="${accent}" opacity="0.88"/>
+          <circle cx="188" cy="240" r="4" fill="${accent}"/><circle cx="188" cy="272" r="4" fill="${accent}"/>
+        `
+      };
+
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+          <defs>
+            <radialGradient id="stageGlow" cx="50%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#232329"/>
+              <stop offset="100%" stop-color="#0b0b0e"/>
+            </radialGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#stageGlow)"/>
+          <circle cx="200" cy="242" r="144" fill="rgba(209,147,99,0.04)" stroke="rgba(226,230,238,0.06)"/>
+          ${shapes[kind] || shapes.tee}
+          <text x="200" y="438" text-anchor="middle" font-family="Syne, sans-serif" font-weight="800" font-size="14" letter-spacing="1.8" fill="#d19363">${code}</text>
+          <text x="200" y="458" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#9a9ea8">${subtitle}</text>
+        </svg>
+      `;
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    /* =========================================================================
+       PRODUCT INVENTORY
+       ========================================================================= */
+    const PRODUCTS = [
+      {
+        id: "barbed-wire-tee",
+        title: "Barbed-Wire Heavyweight Oversized Tee",
+        category: "New Arrivals",
+        fitTag: "Boxy Drop-Shoulder",
+        sizes: ["M", "L", "XL"],
+        price: 899,
+        badge: "New Drop",
+        image: lookbookVisual("tee", "#1b1b20", "#d19363", "DROP 01 • UNISEX", "260GSM Combed Cotton"),
+        desc: "Washed charcoal-black heavyweight tee featuring metallic copper barbed-wire chest emblem and relaxed streetwear drape."
+      },
+      {
+        id: "metallic-crop-bomber",
+        title: "Obsidian Utility Statement Bomber",
+        category: "New Arrivals",
+        fitTag: "Structured Outerwear",
+        sizes: ["S", "M", "L", "XL"],
+        price: 1899,
+        badge: "Bestseller",
+        image: lookbookVisual("outerwear", "#18191e", "#c2c6cf", "OUTERWEAR • 02", "Satin-Lined Shell"),
+        desc: "High-contrast matte black bomber with silver zip hardware, dropped sleeves, and clean pocket tailoring."
+      },
+      {
+        id: "chrome-blade-shades",
+        title: "Chrome Blade Streetwear Shades",
+        category: "Accessories & Eyewear",
+        fitTag: "Unisex Eyewear",
+        sizes: ["One Size"],
+        price: 649,
+        badge: "Trending",
+        image: lookbookVisual("shades", "#14161a", "#c9ced6", "EYEWEAR • UV400", "Metallic Rimless Frame"),
+        desc: "Futuristic wraparound silver-frame shades with dark smoke lenses—built to elevate any night or day fit."
+      },
+      {
+        id: "sculpted-slit-dress",
+        title: "Noir Sculpted High-Slit Party Dress",
+        category: "Dresses & Statement Fits",
+        fitTag: "Statement Partywear",
+        sizes: ["XS", "S", "M", "L"],
+        price: 1499,
+        badge: "Party Fit",
+        image: lookbookVisual("dress", "#151418", "#d19363", "PARTYWEAR • 04", "Stretch Velvet-Touch Knit"),
+        desc: "Sleek fitted evening silhouette with subtle side slit and metallic bronze piping. Effortless club-to-afterparty look."
+      },
+      {
+        id: "distressed-cap",
+        title: "BOLD Distressed 6-Panel Dad Cap",
+        category: "Accessories & Eyewear",
+        fitTag: "Everyday Accent",
+        sizes: ["Adjustable"],
+        price: 499,
+        badge: "Restocked",
+        image: lookbookVisual("cap", "#1e1e24", "#d19363", "HEADWEAR • 05", "Washed Twill + Strapback"),
+        desc: "Clean low-profile charcoal cap with contrast visor trim and metallic buckle closure."
+      },
+      {
+        id: "draped-unisex-trench",
+        title: "Midnight Draped Unisex Trench Coat",
+        category: "Dresses & Statement Fits",
+        fitTag: "Edgy Unisex Silhouette",
+        sizes: ["M", "L", "XL"],
+        price: 2299,
+        badge: "Limited",
+        image: lookbookVisual("coat", "#141519", "#d19363", "STATEMENT • 06", "Fluid Tailored Drape"),
+        desc: "Androgynous longline trench with wide lapels and metallic button detailing—designed to turn heads anywhere in India."
+      }
+    ];
+
+    /* =========================================================================
+       STATE, FILTERING & WHATSAPP LINKS
+       ========================================================================= */
+    const PHONE_WA = "917063277237";
+    let activeCategory = "All";
+
+    const formatINR = (n) => "₹" + Number(n).toLocaleString("en-IN");
+
+    function buildWhatsAppUrl(item, chosenSize) {
+      const sizeText = chosenSize || item.sizes[0];
+      const msg = encodeURIComponent(
+        `Hi B BOLD FOREVER (@bold.unisex)! I'd like to order/inquire about:\n\n• Item: ${item.title}\n• Size: ${sizeText}\n• Price: ${formatINR(item.price)}\n\nPlease share availability & payment details for pan-India shipping.`
+      );
+      return `https://wa.me/${PHONE_WA}?text=${msg}`;
+    }
+
+    function updateCounts() {
+      const cats = ["All", "New Arrivals", "Accessories & Eyewear", "Dresses & Statement Fits"];
+      cats.forEach((c) => {
+        const el = document.getElementById(`cnt-${c}`);
+        if (!el) return;
+        el.textContent = c === "All" ? PRODUCTS.length : PRODUCTS.filter((p) => p.category === c).length;
+      });
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        const isAct = btn.dataset.cat === cat;
+        btn.classList.toggle("active", isAct);
+        btn.setAttribute("aria-pressed", String(isAct));
+      });
+      renderGrid();
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("productGrid");
+      const counter = document.getElementById("itemCounter");
+      const items =
+        activeCategory === "All"
+          ? PRODUCTS
+          : PRODUCTS.filter((p) => p.category === activeCategory);
+
+      counter.textContent = `Showing ${items.length} ${items.length === 1 ? "look" : "looks"}`;
+
+      grid.innerHTML = items
+        .map(
+          (item) => `
+          <article class="product-card">
+            <button
+              type="button"
+              class="product-media"
+              onclick="openModal('${item.id}')"
+              aria-label="Quick view ${item.title}"
+            >
+              <img src="${item.image}" alt="${item.title}" loading="lazy" />
+              <div class="media-badges">
+                <span class="badge-cat">${item.category}</span>
+                <span class="badge-drop">${item.badge}</span>
+              </div>
+              <span class="quick-view-tag">Quick View ↗</span>
+            </button>
+
+            <div class="card-body">
+              <div class="card-top-meta">
+                <span class="card-fit">${item.fitTag}</span>
+                <span class="card-sizes">Sizes: ${item.sizes.join(" / ")}</span>
+              </div>
+
+              <h3 class="card-title">${item.title}</h3>
+              <p class="card-desc">${item.desc}</p>
+
+              <div class="card-bottom">
+                <span class="price">${formatINR(item.price)}</span>
+                <span style="font-size: 0.75rem; color: var(--text-muted);">Pan-India Shipping</span>
+              </div>
+
+              <div class="card-actions">
+                <a
+                  href="${buildWhatsAppUrl(item)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-wa btn-sm"
+                >
+                  Order on WhatsApp
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-outline btn-sm"
+                  onclick="openModal('${item.id}')"
+                >
+                  Quick View
+                </button>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+    }
+
+    /* =========================================================================
+       QUICK-VIEW & INQUIRY MODAL
+       ========================================================================= */
+    const modal = document.getElementById("quickModal");
+    const qmBody = document.getElementById("qmBody");
+    const qmClose = document.getElementById("qmClose");
+    let modalSelectedSize = "";
+
+    function openModal(id) {
+      const item = PRODUCTS.find((p) => p.id === id);
+      if (!item) return;
+      modalSelectedSize = item.sizes[0];
+
+      qmBody.innerHTML = `
+        <div class="modal-photo">
+          <img src="${item.image}" alt="${item.title}" />
+        </div>
+        <div class="modal-info">
+          <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+            <span class="badge-cat">${item.category}</span>
+            <span class="badge-drop">${item.badge}</span>
+          </div>
+
+          <div>
+            <div class="card-fit" style="font-size:0.78rem; margin-bottom:4px;">${item.fitTag}</div>
+            <h2 id="qmTitle" class="display" style="font-size:1.5rem; line-height:1.15;">${item.title}</h2>
+          </div>
+
+          <div class="price" style="font-size:1.85rem; color:var(--copper);">${formatINR(item.price)}</div>
+
+          <p style="font-size:0.92rem; color:var(--text-silver);">${item.desc}</p>
+
+          <div>
+            <div style="font-size:0.74rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--text-muted); font-weight:700; margin-bottom:8px;">
+              Select Size
+            </div>
+            <div class="size-selector" id="sizeSelector">
+              ${item.sizes
+                .map(
+                  (sz, i) => `
+                  <button type="button" class="size-opt ${i === 0 ? "selected" : ""}" data-size="${sz}">
+                    ${sz}
+                  </button>`
+                )
+                .join("")}
+            </div>
+          </div>
+
+          <div style="font-size:0.79rem; color:var(--text-silver); background:var(--bg-card); padding:11px 13px; border-radius:10px; border:1px solid var(--silver-line);">
+            📍 Dispatched from <strong>Siliguri 734003</strong> • Pan-India Shipping • Direct Support: <strong>7063277237</strong>
+          </div>
+
+          <div style="display:grid; gap:10px; margin-top:4px;">
+            <a
+              id="modalWaBtn"
+              href="${buildWhatsAppUrl(item, modalSelectedSize)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-wa"
+            >
+              Order on WhatsApp (${modalSelectedSize})
+            </a>
+            <a
+              href="https://instagram.com/bold.unisex"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              DM on Instagram (@bold.unisex)
+            </a>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll("#sizeSelector .size-opt").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#sizeSelector .size-opt").forEach((b) => b.classList.remove("selected"));
+          btn.classList.add("selected");
+          modalSelectedSize = btn.dataset.size;
+          const waBtn = document.getElementById("modalWaBtn");
+          waBtn.href = buildWhatsAppUrl(item, modalSelectedSize);
+          waBtn.textContent = `Order on WhatsApp (${modalSelectedSize})`;
+        });
+      });
+
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+      qmClose.focus();
+    }
+
+    function closeModal() {
+      modal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function copyPhone() {
+      const phone = "7063277237";
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(phone).then(() => showToast("Phone 7063277237 copied!"));
+      } else {
+        showToast("Call or WhatsApp: 7063277237");
+      }
+    }
+
+    function showToast(text) {
+      const toast = document.getElementById("toast");
+      toast.textContent = text;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    /* =========================================================================
+       NAVIGATION & EVENTS
+       ========================================================================= */
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", () => {
+      const open = mobileMenu.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+
+    mobileMenu.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        mobileMenu.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setCategory(btn.dataset.cat));
+    });
+
+    qmClose.addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+    });
+
+    // Init
+    document.getElementById("year").textContent = new Date().getFullYear();
+    updateCounts();
+    renderGrid();
+  </script>
+</body>
+</html>
